@@ -1,0 +1,336 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+#main{
+  height: 100%;
+  width: 100%;
+  
+}
+
+#header{
+  height: 13%;
+  width: 100%;
+  position: fixed;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#logo{
+ height: 70%;
+ margin: 30px;
+}
+
+#logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.texts{
+  color: rgb(3, 3, 98);
+  display: flex;
+  font-weight: bold;
+}
+
+.texts:hover{
+    color: rgb(156, 98, 211);
+}
+
+#contactDetails{
+   margin-left: 40px;
+   font-weight: lighter;
+}
+
+#contactDetails:hover{
+    color: rgb(156, 98, 211);
+}
+
+.icon{
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.icon:hover{
+      background-color: rgb(10, 126, 164);
+}
+
+#login{
+  padding: 10px;
+  border-radius: 50px;
+  display: flex;
+}
+
+#login:hover{
+  background-color: lightblue;
+}
+
+#try{
+  background-color: rgb(73, 183, 73);
+  padding: 10px 20px;
+  color: white;
+}
+
+#try:hover{
+  background-color: rgb(1, 86, 1);
+}
+
+
+
+#fakeHeader{
+  height: 13%;
+  width: 100%;
+  
+  /* position: fixed; */
+}
+
+#page1{
+  height: 87%;
+  width: 100%;
+  background-color: white;
+}
+
+#strip{
+  height: 8%;
+  width: 100%;
+  background-color: rgb(2, 2, 112);
+  color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+#strip p{
+    font-weight: bold;
+}
+
+#strip u{
+  margin-left: 20px;
+    font-weight: lighter;
+}
+
+#content{
+  width: 100%;
+  height: 76%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#box1{
+  height: 90%;
+  width: 47%;
+  background-color: white;
+  margin: 10px;
+  overflow: hidden;
+}
+
+#box2{
+  height: 90%;
+  width: 47%;
+  background-color: rgb(194, 171, 171);
+  margin: 10px;
+}
+
+#box2 img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+
+}
+
+.box{
+  height: 100px;
+  width: 100px;
+  background-color: blue;
+}
+
+#heading{
+  width: 100%;
+  height: 16%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(3, 3, 131);
+}
+
+#box1 h1{
+  font-weight: 700;
+  color: rgb(0, 0, 89);
+  font-size: 40px;
+  margin: 30px 10px;
+}
+
+#box1 p{
+    font-size: 30px;
+   margin: 30px 10px;
+    font-weight: lighter;
+}
+
+#btns{
+  display: flex;
+}
+
+#btn1{
+  margin: 10px;
+  width: 23%;
+  padding: 10px 20px;
+  color: white;
+  background-color: rgb(89, 196, 232);
+  border-radius: 5px;
+}
+
+#btn1:hover{
+  background-color: rgb(1, 104, 138);
+}
+
+#btn2{
+  margin: 10px;
+  width: 23%;
+  padding: 10px 20px;
+  color: rgb(46, 113, 136);
+  border: 1px solid rgb(49, 117, 139);
+  border-radius: 5px;
+}
+
+
+#btn2:hover{
+  background-color: #bfedff;
+  color:rgb(0, 80, 106);
+  border-color: rgb(0, 80, 106);
+}
+
+#btn2:hover{
+    background-color:rgba(1, 105, 139, 0.375);
+}
+
+
+#page2{
+  height: 100%;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card{
+  height: 350px;
+  width: 250px;
+  border: 1px solid white;
+  margin: 30px ;
+  border-radius: 5%;
+  background-color: white;
+  margin-bottom: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.5);
+
+}
+
+.card:hover{
+    background-color:rgba(244, 240, 240, 0.5) ;
+}
+
+#card1{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: rgb(2, 2, 109);
+}
+
+#card1 p{
+  margin-left: 2px;
+   margin-top: 20px;
+   color: black; 
+}
+
+#card1 u{
+  position: absolute;
+   margin-top: 60px;
+}
+
+#card1:hover{
+    color: rgb(68, 68, 227);
+}
+
+#card2{
+  color: rgb(2, 2, 109);
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+#card2 p{
+  margin-left: 2px;
+   margin-top: 20px;
+   color: black; 
+}
+
+#card2 u{
+  position: absolute;
+   margin-top: 60px;
+   
+}
+
+#card2:hover{
+    color: rgb(68, 68, 227);
+}
+
+#card3{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: rgb(2, 2, 109);
+}
+
+#card3 p{
+  margin-left: 2px;
+   margin-top: 20px;
+}
+
+#card3 u{
+  position: absolute;
+   margin-top: 60px;
+   
+}
+
+#card3:hover{
+    color: rgb(68, 68, 227);
+}
+
+#card4{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: rgb(2, 2, 109);
+}
+
+#card4 p{
+  margin-left: 2px;
+   margin-top: 20px; 
+}
+
+#card4 u{
+  position: absolute;
+   margin-top: 60px;
+}
+
+#card4:hover{
+    color: rgb(68, 68, 227);
+}
+
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 5%;
+}
